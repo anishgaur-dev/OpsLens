@@ -34,9 +34,9 @@ OpsLens is a real-time website monitoring dashboard designed to track website av
 
 ## 📸 Dashboard Preview
 
-(screenshots/Screenshot 2026-12-11 214725.png)
-(screenshots/Screenshot 2026-12-11 214734.png)
-(screenshots/Screenshot 2026-12-11 214746png)
+(screenshots/Screenshot 2026-12-11 214725.jpg)
+(screenshots/Screenshot 2026-12-11 214734.jpg)
+(screenshots/Screenshot 2026-12-11 214746.jpg)
 
 
 ## 📂 Project Structure
