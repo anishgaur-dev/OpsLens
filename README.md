@@ -35,11 +35,12 @@ OpsLens is a real-time website monitoring dashboard designed to track website av
 
 ## 📸 Dashboard Preview
 
-![OpsLens Dashboard 1](./screenshots/Screenshot%202026-12-11%20214725.jpg)
+![OpsLens Dashboard 1](./screenshots/dashboard-1.jpg)
 
-![OpsLens Dashboard 2](./screenshots/Screenshot%202026-12-11%20214734.jpg)
+![OpsLens Dashboard 2](./screenshots/dashboard-2.jpg)
 
-![OpsLens Dashboard 3](./screenshots/Screenshot%202026-12-11%20214746.jpg)
+![OpsLens Dashboard 3](./screenshots/dashboard-3.jpg)
+
 
 
 
