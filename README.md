@@ -35,11 +35,15 @@ OpsLens is a real-time website monitoring dashboard designed to track website av
 
 ## 📸 Dashboard Preview
 
-![OpsLens Dashboard 1](./screenshots/dashboard-1.jpg)
+## 📸 Dashboard Preview
 
-![OpsLens Dashboard 2](./screenshots/dashboard-2.jpg)
+![OpsLens Dashboard](https://raw.githubusercontent.com/anishgaur-dev/OpsLens/main/screenshots/dashboard-1%20(1).png)
+## 📸 Dashboard Preview
 
-![OpsLens Dashboard 3](./screenshots/dashboard-3.jpg)
+![OpsLens Dashboard](https://raw.githubusercontent.com/anishgaur-dev/OpsLens/main/screenshots/dashboard-1%20(2).png)
+## 📸 Dashboard Preview
+
+![OpsLens Dashboard](https://raw.githubusercontent.com/anishgaur-dev/OpsLens/main/screenshots/dashboard-1%20(3).png)
 
 
 
