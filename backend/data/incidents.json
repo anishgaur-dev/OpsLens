@@ -1,0 +1,24 @@
+[
+    {
+        "id": "6de4f32e-91b8-4ef5-bee1-7ab8c827bda4",
+        "monitor_id": "d0a69328-adb4-4767-9459-ddcb16a9f84c",
+        "url": "https://google.com",
+        "title": "Website recovered",
+        "status": "resolved",
+        "started_at": "2026-12-06T15:22:31.488127+00:00",
+        "resolved_at": "2026-12-06T15:23:33.244857+00:00",
+        "duration_seconds": 62,
+        "last_updated": "2026-12-06T15:23:33.244857+00:00"
+    },
+    {
+        "id": "4d8ac29d-652f-4afe-a0e6-8ea4a4961838",
+        "monitor_id": "d0a69328-adb4-4767-9459-ddcb16a9f84c",
+        "url": "https://google.com",
+        "title": "Website recovered",
+        "status": "resolved",
+        "started_at": "2026-12-05T18:22:34.322691+00:00",
+        "resolved_at": "2026-12-05T18:24:11.054064+00:00",
+        "duration_seconds": 97,
+        "last_updated": "2026-12-05T18:24:11.054064+00:00"
+    }
+]
