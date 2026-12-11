@@ -32,11 +32,15 @@ OpsLens is a real-time website monitoring dashboard designed to track website av
 - Pydantic
 
 
+
 ## 📸 Dashboard Preview
 
-(screenshots/Screenshot 2026-12-11 214725.jpg)
-(screenshots/Screenshot 2026-12-11 214734.jpg)
-(screenshots/Screenshot 2026-12-11 214746.jpg)
+![OpsLens Dashboard 1](./screenshots/Screenshot%202026-12-11%20214725.jpg)
+
+![OpsLens Dashboard 2](./screenshots/Screenshot%202026-12-11%20214734.jpg)
+
+![OpsLens Dashboard 3](./screenshots/Screenshot%202026-12-11%20214746.jpg)
+
 
 
 ## 📂 Project Structure
